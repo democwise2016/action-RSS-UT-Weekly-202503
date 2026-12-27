@@ -1,0 +1,129 @@
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0" xmlns:media="http://www.rssboard.org/media-rss" version="2.0">
+  <channel>
+    <title><![CDATA[技术爬爬虾  TechShrimp[YT+]]]></title>
+    <link>http://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g</link>
+    <image>
+      <url>https://yt3.ggpht.com/rRAzG2m5CPpd5eI-WTIlldG2mb9AHVV0AbqxrbSqV8z-E1BX0OUfhl5IC0nYUCepGsXs3A8l=s88-c-k-c0x00ffffff-no-rj</url>
+      <title>技术爬爬虾  TechShrimp[YT+]</title>
+      <link>http://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g</link>
+    </image>
+    <language>en-us</language>
+    <atom:link href="https://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g" rel="self" type="application/rss+xml"/>
+    <copyright><![CDATA[技术爬爬虾  TechShrimp[YT+]]]></copyright>
+    <itunes:author><![CDATA[技术爬爬虾  TechShrimp[YT+]]]></itunes:author>
+    <itunes:summary>
+      <![CDATA[
+      分享有趣实用的计算机知识，还有软件DIY，商务邮箱:  techshrimp@163.com<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g</a>
+      ]]>
+    </itunes:summary>
+    <description>
+      <![CDATA[
+      分享有趣实用的计算机知识，还有软件DIY，商务邮箱:  techshrimp@163.com<br />
+<br />
+<a href="https://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g" target="_blank">https://www.youtube.com/feeds/videos.xml?channel_id=UCa6D2k5qhpOI9I-WT8fpd6g</a>
+      ]]>
+    </description>
+    <itunes:owner>
+      <itunes:name><![CDATA[技术爬爬虾  TechShrimp[YT+]]]></itunes:name>
+    </itunes:owner>
+    <itunes:image href="https://yt3.ggpht.com/rRAzG2m5CPpd5eI-WTIlldG2mb9AHVV0AbqxrbSqV8z-E1BX0OUfhl5IC0nYUCepGsXs3A8l=s88-c-k-c0x00ffffff-no-rj"/>
+<item>
+      <title><![CDATA[从零开始用AI开发原生手机APP，安卓+iOS完整教程 #AI #手机APP #人工智能 #科技 #计算机]]></title>
+      <link>https://www.youtube.com/watch?v=ffU5nCQOhg0</link>
+      <itunes:title><![CDATA[从零开始用AI开发原生手机APP，安卓+iOS完整教程 #AI #手机APP #人工智能 #科技 #计算机]]></itunes:title>
+      <itunes:author><![CDATA[技术爬爬虾  TechShrimp]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ffU5nCQOhg0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><h1>值得閱讀的理由</h1><ul><li>掌握如何利用 AI Agent 工具（如 CodeX）自動撰寫雙平台原生代碼，打破程式設計的高門檻。</li><li>完整學習從專案環境搭建、AI 需求引導、模擬器自動偵錯到真機部署的完整實作路徑。</li><li>了解免除 Apple 開發者昂貴年費的實戰技巧，透過側載工具長久使用自製 iOS 應用。</li></ul><hr /><h1>摘要</h1><h2>AI 時代的原生 App 開發策略與 Android 實戰</h2><p>作者指出，隨著人工智慧技術的突破，編程門檻已顯著降低，開發者不再需要妥協於跨平台框架，而是可以直接讓 AI 分別替 <strong>Android</strong> 與 <strong>iOS</strong> 打造效能最優異的<strong>原生應用</strong>，以全面發揮手機的硬體效能與專屬特性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_99.jpg" /></p><p>在 Android 實作環節，作者示範了在 <strong>Android Studio</strong> 中選用現代原生模板 <strong>Jetpack Compose</strong> 建立專案，並藉由 AI 工具 <strong>CodeX</strong> 的「Grilling」問答技能釐清 App 業務邏輯。隨後 AI 便能自主編寫代碼，並在虛擬模擬器中自動化進行構建、部署與功能驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_393.jpg" /></p><p>完成基本開發後，作者詳細介紹了將應用安裝至實體手機的步驟，包括開啟<strong>開發者模式</strong>與 <strong>USB 偵錯</strong>；同時也指引了分發管道，從透過 GitHub Releases 發布免費開源的 <strong>APK</strong>，到打包簽名 <strong>AAB 檔案</strong>並上傳至 <strong>Google Play</strong> 控制台的規範流程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_600.jpg" /></p><h2>iOS 原生開發流程與免費側載突破方案</h2><p>針對 iOS 系統，作者引導觀眾在 Mac 電腦上使用 <strong>Xcode</strong> 搭配現代的 <strong>SwiftUI</strong> 框架建立工程，並再次運用 AI Agent 自動調用 iOS 模擬器完成程式碼生成與偵錯驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_692.jpg" /></p><p>在真機測試與部署方面，作者指出免費個人 Apple 帳號存在 7 天證書過期的限制。除了官方付費加入開發者計畫的常規途徑外，作者特別分享了巧妙解法：將 App 打包為 <strong>IPA 檔案</strong>並透過側載工具 <strong>AltStore</strong> 安裝，利用背景自動刷新機制達成免繳年費即可長期自用 App 的實用目標。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ffU5nCQOhg0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><h1>值得閱讀的理由</h1><ul><li>掌握如何利用 AI Agent 工具（如 CodeX）自動撰寫雙平台原生代碼，打破程式設計的高門檻。</li><li>完整學習從專案環境搭建、AI 需求引導、模擬器自動偵錯到真機部署的完整實作路徑。</li><li>了解免除 Apple 開發者昂貴年費的實戰技巧，透過側載工具長久使用自製 iOS 應用。</li></ul><hr /><h1>摘要</h1><h2>AI 時代的原生 App 開發策略與 Android 實戰</h2><p>作者指出，隨著人工智慧技術的突破，編程門檻已顯著降低，開發者不再需要妥協於跨平台框架，而是可以直接讓 AI 分別替 <strong>Android</strong> 與 <strong>iOS</strong> 打造效能最優異的<strong>原生應用</strong>，以全面發揮手機的硬體效能與專屬特性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_99.jpg" /></p><p>在 Android 實作環節，作者示範了在 <strong>Android Studio</strong> 中選用現代原生模板 <strong>Jetpack Compose</strong> 建立專案，並藉由 AI 工具 <strong>CodeX</strong> 的「Grilling」問答技能釐清 App 業務邏輯。隨後 AI 便能自主編寫代碼，並在虛擬模擬器中自動化進行構建、部署與功能驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_393.jpg" /></p><p>完成基本開發後，作者詳細介紹了將應用安裝至實體手機的步驟，包括開啟<strong>開發者模式</strong>與 <strong>USB 偵錯</strong>；同時也指引了分發管道，從透過 GitHub Releases 發布免費開源的 <strong>APK</strong>，到打包簽名 <strong>AAB 檔案</strong>並上傳至 <strong>Google Play</strong> 控制台的規範流程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_600.jpg" /></p><h2>iOS 原生開發流程與免費側載突破方案</h2><p>針對 iOS 系統，作者引導觀眾在 Mac 電腦上使用 <strong>Xcode</strong> 搭配現代的 <strong>SwiftUI</strong> 框架建立工程，並再次運用 AI Agent 自動調用 iOS 模擬器完成程式碼生成與偵錯驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_692.jpg" /></p><p>在真機測試與部署方面，作者指出免費個人 Apple 帳號存在 7 天證書過期的限制。除了官方付費加入開發者計畫的常規途徑外，作者特別分享了巧妙解法：將 App 打包為 <strong>IPA 檔案</strong>並透過側載工具 <strong>AltStore</strong> 安裝，利用背景自動刷新機制達成免繳年費即可長期自用 App 的實用目標。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/ffU5nCQOhg0/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><h1>值得閱讀的理由</h1><ul><li>掌握如何利用 AI Agent 工具（如 CodeX）自動撰寫雙平台原生代碼，打破程式設計的高門檻。</li><li>完整學習從專案環境搭建、AI 需求引導、模擬器自動偵錯到真機部署的完整實作路徑。</li><li>了解免除 Apple 開發者昂貴年費的實戰技巧，透過側載工具長久使用自製 iOS 應用。</li></ul><hr /><h1>摘要</h1><h2>AI 時代的原生 App 開發策略與 Android 實戰</h2><p>作者指出，隨著人工智慧技術的突破，編程門檻已顯著降低，開發者不再需要妥協於跨平台框架，而是可以直接讓 AI 分別替 <strong>Android</strong> 與 <strong>iOS</strong> 打造效能最優異的<strong>原生應用</strong>，以全面發揮手機的硬體效能與專屬特性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_99.jpg" /></p><p>在 Android 實作環節，作者示範了在 <strong>Android Studio</strong> 中選用現代原生模板 <strong>Jetpack Compose</strong> 建立專案，並藉由 AI 工具 <strong>CodeX</strong> 的「Grilling」問答技能釐清 App 業務邏輯。隨後 AI 便能自主編寫代碼，並在虛擬模擬器中自動化進行構建、部署與功能驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_393.jpg" /></p><p>完成基本開發後，作者詳細介紹了將應用安裝至實體手機的步驟，包括開啟<strong>開發者模式</strong>與 <strong>USB 偵錯</strong>；同時也指引了分發管道，從透過 GitHub Releases 發布免費開源的 <strong>APK</strong>，到打包簽名 <strong>AAB 檔案</strong>並上傳至 <strong>Google Play</strong> 控制台的規範流程。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_600.jpg" /></p><h2>iOS 原生開發流程與免費側載突破方案</h2><p>針對 iOS 系統，作者引導觀眾在 Mac 電腦上使用 <strong>Xcode</strong> 搭配現代的 <strong>SwiftUI</strong> 框架建立工程，並再次運用 AI Agent 自動調用 iOS 模擬器完成程式碼生成與偵錯驗證。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/ffU5nCQOhg0_692.jpg" /></p><p>在真機測試與部署方面，作者指出免費個人 Apple 帳號存在 7 天證書過期的限制。除了官方付費加入開發者計畫的常規途徑外，作者特別分享了巧妙解法：將 App 打包為 <strong>IPA 檔案</strong>並透過側載工具 <strong>AltStore</strong> 安裝，利用背景自動刷新機制達成免繳年費即可長期自用 App 的實用目標。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=ffU5nCQOhg0">https://www.youtube.com/watch?v=ffU5nCQOhg0</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/ffU5nCQOhg0/hqdefault.jpg"/>
+      <pubDate>2026-12-08T07:51:28.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[如何长期稳定使用Claude订阅，原理+实操的手把手教学]]></title>
+      <link>https://www.youtube.com/watch?v=8lNWd7PvvCU</link>
+      <itunes:title><![CDATA[如何长期稳定使用Claude订阅，原理+实操的手把手教学]]></itunes:title>
+      <itunes:author><![CDATA[技术爬爬虾  TechShrimp]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/8lNWd7PvvCU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><h1>值得閱讀的理由</h1><ul><li>深入剖析 Claude 防封號的核心原理，詳解乾淨獨享 IP 與避免連坐機制的關鍵技術。</li><li>完整示範海外伺服器搭建節點、虛擬網卡全域代理，以及關閉 IPv6、時區偽裝與安全 DNS 的實戰流程。</li><li>提供透過 Google Play 順利綁卡訂閱的技巧，並傳授利用 Hyper-V 虛擬機環境隔離與長期「養號」的最佳實踐策略。</li></ul><hr /><h1>摘要</h1><h2>海外伺服器搭建與獨享節點配置</h2><p>作者指出，長期穩定使用 <strong>Claude</strong> 訂閱的關鍵在於確保 IP 地址<strong>乾淨、純粹且獨享</strong>，避免因共用代理節點而觸發官方的<strong>連坐封號機制</strong>。作者以租用美國紐約的海外伺服器為例，示範透過 <strong>SSH</strong> 連線伺服器並執行一鍵腳本生成 <strong>VLESS</strong> 節點。接著，在本地端利用 <strong>Clash Verge</strong> 匯入轉換後的訂閱檔，並特別強調必須開啟<strong>虛擬網卡模式</strong>，確保電腦所有流量皆經由代理轉發，杜絕本機真實流量遺漏。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_190.jpg" /></p><h2>環境偽裝與安全防護細節調整</h2><p>在節點連線建立後，作者進一步說明消除環境破綻的各項防護步驟。為了防止真實位置曝光，作者展示了手動關閉本機網卡的 <strong>IPv6 協定</strong>，並將作業系統時區調整為伺服器對應的<strong>美國時區</strong>且開啟夏令時間。此外，瀏覽器端也需啟用以 <strong>Cloudflare</strong> 為主的<strong>安全 DNS</strong>，並調整語言偏好設定為<strong>僅保留英語</strong>。作者強調，每次登入前都應在檢測網站確認所有指標皆呈現<strong>綠燈</strong>，才能確保連線萬無一失。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_313.jpg" /></p><h2>帳號註冊與 Google Play 訂閱實操</h2><p>在註冊方面，作者推薦使用全新乾淨的 <strong>Google 帳號</strong>或自建域名企業信箱登入，只要連線環境足夠純淨即可免除手機號碼驗證。針對付費訂閱難題，作者以<strong>安卓手機</strong>搭配 <strong>Google Play 商店</strong>為例，將商店地區設為美國並綁定支援外幣支付的<strong>雙幣信用卡</strong>，隨後在官方 App 內即可順利升級 <strong>Claude Pro</strong> 訂閱。作者建議初期先訂閱 Pro 方案使用數月進行養號，待帳號穩定後再考慮更高階方案。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_396.jpg" /></p><h2>虛擬機隔離、Claude Code 與長效養號心法</h2><p>針對使用 <strong>Claude Code</strong> 的進階需求，作者建議利用 Windows 內建的 <strong>Hyper-V</strong> 建立獨立虛擬機，維持乾淨環境並嚴格遵守「<strong>一機一號</strong>」原則，切忌頻繁切換帳號或接入其他國產模型折騰。最後，作者分享了<strong>長效養號策略</strong>：新帳號需定期以網頁版正常對話互動，使用 Claude Code 時避免耗盡用量（建議保留 20% 至 30% 額度），平時亦可同時培育小號備用，建立安全穩固的 AI 開發環境。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>00:00 引言</p><p>00:33 海外服务器</p><p>01:30 搭建节点</p><p>03:10 其他安全问题</p><p>05:13 注册+订阅Claude</p><p>06:36 Claude Code</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/8lNWd7PvvCU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><h1>值得閱讀的理由</h1><ul><li>深入剖析 Claude 防封號的核心原理，詳解乾淨獨享 IP 與避免連坐機制的關鍵技術。</li><li>完整示範海外伺服器搭建節點、虛擬網卡全域代理，以及關閉 IPv6、時區偽裝與安全 DNS 的實戰流程。</li><li>提供透過 Google Play 順利綁卡訂閱的技巧，並傳授利用 Hyper-V 虛擬機環境隔離與長期「養號」的最佳實踐策略。</li></ul><hr /><h1>摘要</h1><h2>海外伺服器搭建與獨享節點配置</h2><p>作者指出，長期穩定使用 <strong>Claude</strong> 訂閱的關鍵在於確保 IP 地址<strong>乾淨、純粹且獨享</strong>，避免因共用代理節點而觸發官方的<strong>連坐封號機制</strong>。作者以租用美國紐約的海外伺服器為例，示範透過 <strong>SSH</strong> 連線伺服器並執行一鍵腳本生成 <strong>VLESS</strong> 節點。接著，在本地端利用 <strong>Clash Verge</strong> 匯入轉換後的訂閱檔，並特別強調必須開啟<strong>虛擬網卡模式</strong>，確保電腦所有流量皆經由代理轉發，杜絕本機真實流量遺漏。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_190.jpg" /></p><h2>環境偽裝與安全防護細節調整</h2><p>在節點連線建立後，作者進一步說明消除環境破綻的各項防護步驟。為了防止真實位置曝光，作者展示了手動關閉本機網卡的 <strong>IPv6 協定</strong>，並將作業系統時區調整為伺服器對應的<strong>美國時區</strong>且開啟夏令時間。此外，瀏覽器端也需啟用以 <strong>Cloudflare</strong> 為主的<strong>安全 DNS</strong>，並調整語言偏好設定為<strong>僅保留英語</strong>。作者強調，每次登入前都應在檢測網站確認所有指標皆呈現<strong>綠燈</strong>，才能確保連線萬無一失。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_313.jpg" /></p><h2>帳號註冊與 Google Play 訂閱實操</h2><p>在註冊方面，作者推薦使用全新乾淨的 <strong>Google 帳號</strong>或自建域名企業信箱登入，只要連線環境足夠純淨即可免除手機號碼驗證。針對付費訂閱難題，作者以<strong>安卓手機</strong>搭配 <strong>Google Play 商店</strong>為例，將商店地區設為美國並綁定支援外幣支付的<strong>雙幣信用卡</strong>，隨後在官方 App 內即可順利升級 <strong>Claude Pro</strong> 訂閱。作者建議初期先訂閱 Pro 方案使用數月進行養號，待帳號穩定後再考慮更高階方案。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_396.jpg" /></p><h2>虛擬機隔離、Claude Code 與長效養號心法</h2><p>針對使用 <strong>Claude Code</strong> 的進階需求，作者建議利用 Windows 內建的 <strong>Hyper-V</strong> 建立獨立虛擬機，維持乾淨環境並嚴格遵守「<strong>一機一號</strong>」原則，切忌頻繁切換帳號或接入其他國產模型折騰。最後，作者分享了<strong>長效養號策略</strong>：新帳號需定期以網頁版正常對話互動，使用 Claude Code 時避免耗盡用量（建議保留 20% 至 30% 額度），平時亦可同時培育小號備用，建立安全穩固的 AI 開發環境。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>00:00 引言</p><p>00:33 海外服务器</p><p>01:30 搭建节点</p><p>03:10 其他安全问题</p><p>05:13 注册+订阅Claude</p><p>06:36 Claude Code</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/8lNWd7PvvCU/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><h1>值得閱讀的理由</h1><ul><li>深入剖析 Claude 防封號的核心原理，詳解乾淨獨享 IP 與避免連坐機制的關鍵技術。</li><li>完整示範海外伺服器搭建節點、虛擬網卡全域代理，以及關閉 IPv6、時區偽裝與安全 DNS 的實戰流程。</li><li>提供透過 Google Play 順利綁卡訂閱的技巧，並傳授利用 Hyper-V 虛擬機環境隔離與長期「養號」的最佳實踐策略。</li></ul><hr /><h1>摘要</h1><h2>海外伺服器搭建與獨享節點配置</h2><p>作者指出，長期穩定使用 <strong>Claude</strong> 訂閱的關鍵在於確保 IP 地址<strong>乾淨、純粹且獨享</strong>，避免因共用代理節點而觸發官方的<strong>連坐封號機制</strong>。作者以租用美國紐約的海外伺服器為例，示範透過 <strong>SSH</strong> 連線伺服器並執行一鍵腳本生成 <strong>VLESS</strong> 節點。接著，在本地端利用 <strong>Clash Verge</strong> 匯入轉換後的訂閱檔，並特別強調必須開啟<strong>虛擬網卡模式</strong>，確保電腦所有流量皆經由代理轉發，杜絕本機真實流量遺漏。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_190.jpg" /></p><h2>環境偽裝與安全防護細節調整</h2><p>在節點連線建立後，作者進一步說明消除環境破綻的各項防護步驟。為了防止真實位置曝光，作者展示了手動關閉本機網卡的 <strong>IPv6 協定</strong>，並將作業系統時區調整為伺服器對應的<strong>美國時區</strong>且開啟夏令時間。此外，瀏覽器端也需啟用以 <strong>Cloudflare</strong> 為主的<strong>安全 DNS</strong>，並調整語言偏好設定為<strong>僅保留英語</strong>。作者強調，每次登入前都應在檢測網站確認所有指標皆呈現<strong>綠燈</strong>，才能確保連線萬無一失。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_313.jpg" /></p><h2>帳號註冊與 Google Play 訂閱實操</h2><p>在註冊方面，作者推薦使用全新乾淨的 <strong>Google 帳號</strong>或自建域名企業信箱登入，只要連線環境足夠純淨即可免除手機號碼驗證。針對付費訂閱難題，作者以<strong>安卓手機</strong>搭配 <strong>Google Play 商店</strong>為例，將商店地區設為美國並綁定支援外幣支付的<strong>雙幣信用卡</strong>，隨後在官方 App 內即可順利升級 <strong>Claude Pro</strong> 訂閱。作者建議初期先訂閱 Pro 方案使用數月進行養號，待帳號穩定後再考慮更高階方案。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/8lNWd7PvvCU_396.jpg" /></p><h2>虛擬機隔離、Claude Code 與長效養號心法</h2><p>針對使用 <strong>Claude Code</strong> 的進階需求，作者建議利用 Windows 內建的 <strong>Hyper-V</strong> 建立獨立虛擬機，維持乾淨環境並嚴格遵守「<strong>一機一號</strong>」原則，切忌頻繁切換帳號或接入其他國產模型折騰。最後，作者分享了<strong>長效養號策略</strong>：新帳號需定期以網頁版正常對話互動，使用 Claude Code 時避免耗盡用量（建議保留 20% 至 30% 額度），平時亦可同時培育小號備用，建立安全穩固的 AI 開發環境。</p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=8lNWd7PvvCU">https://www.youtube.com/watch?v=8lNWd7PvvCU</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>00:00 引言</p><p>00:33 海外服务器</p><p>01:30 搭建节点</p><p>03:10 其他安全问题</p><p>05:13 注册+订阅Claude</p><p>06:36 Claude Code</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/8lNWd7PvvCU/hqdefault.jpg"/>
+      <pubDate>2026-10-20T04:50:24.000Z</pubDate>
+    </item><item>
+      <title><![CDATA[大数据平台进入 Agent 时代：DataBuddy全链路实战教程]]></title>
+      <link>https://www.youtube.com/watch?v=hIPfdmEHLKY</link>
+      <itunes:title><![CDATA[大数据平台进入 Agent 时代：DataBuddy全链路实战教程]]></itunes:title>
+      <itunes:author><![CDATA[技术爬爬虾  TechShrimp]]></itunes:author>
+      <itunes:summary>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/hIPfdmEHLKY/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解大數據架構如何全面邁入 <strong>AI Agent 時代</strong>，探索數據平台從「人主動查詢」轉變為「智慧體自主調度」的革新趨勢。</li><li>全面掌握騰訊雲 <strong>DataBuddy</strong> 在自然語言建倉、<strong>統一語義層（Unity Semantics）</strong>以及抑制 Text-to-SQL 幻覺的核心落地實務。</li><li>剖析企業將 Agent 接入生產環境時必備的<strong>安全防禦架構</strong>，包括雙向 Guardrail、OBO 身分綁定與防範提示詞注入等高規格合規機制。</li></ul><hr /><h1>摘要</h1><h2>數據平台的典範轉移：Agent 時代與 DataBuddy 的誕生</h2><p>作者指出，隨著人工智慧快速演進，數據的終端消費者正逐漸從人類轉向各類 <strong>Agent</strong>，傳統繁重的 <strong>ETL 開發</strong>、數倉分層規劃與指標治理已無法滿足高頻自動化的需求。為應對這場變革，騰訊雲推出了專為數據分析師與工程師設計的智慧體工作台 <strong>DataBuddy</strong>，旨在透過對話式互動降低重複開發負擔，實現研發效率提升與數據管線的故障自癒。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_119.jpg" /></p><h2>對話式數倉工程與統一語義層的突破</h2><p>在實務展示中，作者示範了使用者僅需透過自然語言，即可驅動 <strong>DataBuddy</strong> 自主完成多源數據整合、數倉分層架構設計與 ETL 程式碼編寫。更重要的是，系統依託核心底座<strong>統一語義層（Unity Semantics）</strong>作為業務中樞，將各項業務口徑與規則沉澱為機器可讀知識，顯著提升了 <strong>Text-to-SQL</strong> 的準確率並有效抑制 AI 幻覺，即使面對複雜的 RFM 客戶分群分析也能維持業務指標的一致性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_476.jpg" /></p><h2>全自動治理與堅不可摧的企業級安全體系</h2><p>除了建倉與分析，作者進一步介紹了 <strong>DataBuddy</strong> 內建的治理 Agent，能自主巡檢數倉問題並執行敏感數據的識別與批次脫敏。針對 Agent 直接接觸生產數據所伴隨的<strong>提示詞注入</strong>、越權存取與高危 SQL 風險，平台打造了<strong>雙向 Agent Guardrail</strong>、OBO（On-Behalf-Of）身分強綁定與秒級審計體系，全面對標 <strong>OWASP LLM Top 10</strong> 標準，原生對接 DLC 計算引擎，讓企業在零遷移成本下安全重塑數據生產力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_700.jpg" /></p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>#DataBuddy #Agent #腾讯云 #大数据 #数据平台 #数据仓库 #AI #数据分析 #数据治理</p><p></p><p>00:00 引言</p><p>01:59 数据工程</p><p>04:10 数据分析</p><p>07:53 数据治理</p>]]>
+      </itunes:summary>
+      <description>
+        <![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/hIPfdmEHLKY/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解大數據架構如何全面邁入 <strong>AI Agent 時代</strong>，探索數據平台從「人主動查詢」轉變為「智慧體自主調度」的革新趨勢。</li><li>全面掌握騰訊雲 <strong>DataBuddy</strong> 在自然語言建倉、<strong>統一語義層（Unity Semantics）</strong>以及抑制 Text-to-SQL 幻覺的核心落地實務。</li><li>剖析企業將 Agent 接入生產環境時必備的<strong>安全防禦架構</strong>，包括雙向 Guardrail、OBO 身分綁定與防範提示詞注入等高規格合規機制。</li></ul><hr /><h1>摘要</h1><h2>數據平台的典範轉移：Agent 時代與 DataBuddy 的誕生</h2><p>作者指出，隨著人工智慧快速演進，數據的終端消費者正逐漸從人類轉向各類 <strong>Agent</strong>，傳統繁重的 <strong>ETL 開發</strong>、數倉分層規劃與指標治理已無法滿足高頻自動化的需求。為應對這場變革，騰訊雲推出了專為數據分析師與工程師設計的智慧體工作台 <strong>DataBuddy</strong>，旨在透過對話式互動降低重複開發負擔，實現研發效率提升與數據管線的故障自癒。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_119.jpg" /></p><h2>對話式數倉工程與統一語義層的突破</h2><p>在實務展示中，作者示範了使用者僅需透過自然語言，即可驅動 <strong>DataBuddy</strong> 自主完成多源數據整合、數倉分層架構設計與 ETL 程式碼編寫。更重要的是，系統依託核心底座<strong>統一語義層（Unity Semantics）</strong>作為業務中樞，將各項業務口徑與規則沉澱為機器可讀知識，顯著提升了 <strong>Text-to-SQL</strong> 的準確率並有效抑制 AI 幻覺，即使面對複雜的 RFM 客戶分群分析也能維持業務指標的一致性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_476.jpg" /></p><h2>全自動治理與堅不可摧的企業級安全體系</h2><p>除了建倉與分析，作者進一步介紹了 <strong>DataBuddy</strong> 內建的治理 Agent，能自主巡檢數倉問題並執行敏感數據的識別與批次脫敏。針對 Agent 直接接觸生產數據所伴隨的<strong>提示詞注入</strong>、越權存取與高危 SQL 風險，平台打造了<strong>雙向 Agent Guardrail</strong>、OBO（On-Behalf-Of）身分強綁定與秒級審計體系，全面對標 <strong>OWASP LLM Top 10</strong> 標準，原生對接 DLC 計算引擎，讓企業在零遷移成本下安全重塑數據生產力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_700.jpg" /></p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>#DataBuddy #Agent #腾讯云 #大数据 #数据平台 #数据仓库 #AI #数据分析 #数据治理</p><p></p><p>00:00 引言</p><p>01:59 数据工程</p><p>04:10 数据分析</p><p>07:53 数据治理</p>]]>
+      </description>
+      <content:encoded><![CDATA[<hr style="clear:both" />
+
+<p><img src="https://img.youtube.com/vi/hIPfdmEHLKY/maxresdefault.jpg" /></p><p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><h1>值得閱讀的理由</h1><ul><li>深入了解大數據架構如何全面邁入 <strong>AI Agent 時代</strong>，探索數據平台從「人主動查詢」轉變為「智慧體自主調度」的革新趨勢。</li><li>全面掌握騰訊雲 <strong>DataBuddy</strong> 在自然語言建倉、<strong>統一語義層（Unity Semantics）</strong>以及抑制 Text-to-SQL 幻覺的核心落地實務。</li><li>剖析企業將 Agent 接入生產環境時必備的<strong>安全防禦架構</strong>，包括雙向 Guardrail、OBO 身分綁定與防範提示詞注入等高規格合規機制。</li></ul><hr /><h1>摘要</h1><h2>數據平台的典範轉移：Agent 時代與 DataBuddy 的誕生</h2><p>作者指出，隨著人工智慧快速演進，數據的終端消費者正逐漸從人類轉向各類 <strong>Agent</strong>，傳統繁重的 <strong>ETL 開發</strong>、數倉分層規劃與指標治理已無法滿足高頻自動化的需求。為應對這場變革，騰訊雲推出了專為數據分析師與工程師設計的智慧體工作台 <strong>DataBuddy</strong>，旨在透過對話式互動降低重複開發負擔，實現研發效率提升與數據管線的故障自癒。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_119.jpg" /></p><h2>對話式數倉工程與統一語義層的突破</h2><p>在實務展示中，作者示範了使用者僅需透過自然語言，即可驅動 <strong>DataBuddy</strong> 自主完成多源數據整合、數倉分層架構設計與 ETL 程式碼編寫。更重要的是，系統依託核心底座<strong>統一語義層（Unity Semantics）</strong>作為業務中樞，將各項業務口徑與規則沉澱為機器可讀知識，顯著提升了 <strong>Text-to-SQL</strong> 的準確率並有效抑制 AI 幻覺，即使面對複雜的 RFM 客戶分群分析也能維持業務指標的一致性。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_476.jpg" /></p><h2>全自動治理與堅不可摧的企業級安全體系</h2><p>除了建倉與分析，作者進一步介紹了 <strong>DataBuddy</strong> 內建的治理 Agent，能自主巡檢數倉問題並執行敏感數據的識別與批次脫敏。針對 Agent 直接接觸生產數據所伴隨的<strong>提示詞注入</strong>、越權存取與高危 SQL 風險，平台打造了<strong>雙向 Agent Guardrail</strong>、OBO（On-Behalf-Of）身分強綁定與秒級審計體系，全面對標 <strong>OWASP LLM Top 10</strong> 標準，原生對接 DLC 計算引擎，讓企業在零遷移成本下安全重塑數據生產力。</p><p><img src="https://democwise2016.github.io/action-RSS-UT-Weekly-202503/file-cache/hIPfdmEHLKY_700.jpg" /></p><hr />
+
+<hr style="clear:both" />
+=============
+<p><a href="https://www.youtube.com/watch?v=hIPfdmEHLKY">https://www.youtube.com/watch?v=hIPfdmEHLKY</a></p><p>会员频道有自制课程《小白玩转Git/Github，全功能精讲》</p><p></p><p>#DataBuddy #Agent #腾讯云 #大数据 #数据平台 #数据仓库 #AI #数据分析 #数据治理</p><p></p><p>00:00 引言</p><p>01:59 数据工程</p><p>04:10 数据分析</p><p>07:53 数据治理</p>]]></content:encoded>
+      <itunes:image href="https://i.ytimg.com/vi/hIPfdmEHLKY/hqdefault.jpg"/>
+      <pubDate>2026-10-10T07:48:56.000Z</pubDate>
+    </item></channel>
+</rss>
